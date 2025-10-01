@@ -1,0 +1,11 @@
+1......Statement:
+Use Statement for simple queries where you do not need to pass dynamic values. It is suitable for executing static SQL statements.
+It can lead to SQL injection vulnerabilities if user inputs are included in the query directly.
+PreparedStatement:
+
+
+2..........PreparedStatement:
+->Use PreparedStatement when you need to execute a SQL query multiple times with different parameters.
+It is efficient as it allows the query to be compiled only once and can be executed multiple times with different values.
+
+->It helps prevent SQL injection attacks, as user inputs are treated as parameter values, not as executable SQL code.
